@@ -19,7 +19,11 @@ const userSchema = new mongoose.Schema({
             type: mongoose.Schema.Types.ObjectId,
             ref: "Problem"
         }
-    ]
+    ],
+    isAdmin: {
+        type: Boolean,
+        default: false
+    }
 }, {timestamps: true});
 
 const userModel = mongoose.models.User || mongoose.model("User", userSchema)

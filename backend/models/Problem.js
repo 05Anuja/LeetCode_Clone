@@ -11,9 +11,9 @@ const problemSchema = new mongoose.Schema({
     },
     difficulty: {
         type: String,
-        enum: ["Easy", "Medimu", "Hard"]
+        enum: ["Easy", "Medium", "Hard"]
     },
-    tage: [String],
+    tags: [String],
     examples: [
         {
             input: String,
